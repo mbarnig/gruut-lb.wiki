@@ -12,7 +12,7 @@ Here is the description how Luxembourgish is added as additional language in rha
 
 4. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.corpus2db --corpus /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.corpus --database /home/mbarnig/Downloads/lb-lb/LOD/ipa/lexicon.db` to add the grapheme/phoneme alignments from g2p.corpus to the lexicon database
 
-5. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.g2p train --corpus /home/mbarnig/Downloads/lb-lb/LOD/espeak/g2p.corpus --output g/home/mbarnig/Downloads/lb-lb/LOD/espeak/model.crf`  
+5. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.g2p train --corpus /home/mbarnig/Downloads/lb-lb/LOD/espeak/g2p.corpus --output /home/mbarnig/Downloads/lb-lb/LOD/espeak/model.crf`  
 
 ### model.crf creation for eSpeak lexicon
 
