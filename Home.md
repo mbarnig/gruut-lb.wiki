@@ -32,7 +32,7 @@ done < $filename
 
 6. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.lexicon2db --casing lower --lexicon /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-espeak.txt --database /home/mbarnig/Downloads/lb-lb/LOD/espeak/lexicon.db`
 
-7. in folder `PHONETISAURUS/phonetisaurus-pypi`, run the command `phonetisaurus train --corpus /home/mbarnig/GRUUT/gruut/gruut-lang-lb/espeak-input/g2p.corpus --model /home/mbarnig/GRUUT/gruut/gruut-lang-lb/espeak-input/g2p.fst /home/mbarnig/GRUUT/gruut/gruut-lang-lb/espeak-input/lexicon-LOD-espeak.txt` 
+7. in folder `PHONETISAURUS/phonetisaurus-pypi`, run the command `phonetisaurus train --corpus /home/mbarnig/Downloads/lb-lb/LOD/espeak/g2p.corpus --model /home/mbarnig/Downloads/lb-lb/LOD/espeak/g2p.fst /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-espeak.txt` 
 
 8. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.g2p train --corpus gruut-lang-lb/espeak-input/g2p.corpus --output gruut-lang-lb/gruut_lang_lb/espeak/g2p/model.crf`   
 
