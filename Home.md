@@ -6,7 +6,7 @@ Here is the description how Luxembourgish is added as additional language in rha
 
 1. replace the pipe / | / in file [lexicon-LOD-gruut-pipe.txt]() with [space] to create the file [lexicon-LOD-ipa.txt]()
 
-2. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.lexicon2db --casing lower --lexicon /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-ipa.txt --database /home/mbarnig/Downloads/lb-lb/LOD/ipa/lexicon.db
+2. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.lexicon2db --casing lower --lexicon /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-ipa.txt --database /home/mbarnig/Downloads/lb-lb/LOD/ipa/lexicon.db`
 
 3. in folder `PHONETISAURUS/phonetisaurus-pypi`, run the command `phonetisaurus train --corpus /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.corpus --model /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.fst /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-ipa.txt` 
 
