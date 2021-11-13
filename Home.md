@@ -13,12 +13,13 @@ I added the following files :
 * gruut-lang-lb/setup.py
 * gruut-lang-lb/gruut_lang_lb/VERSION
 * gruut-lang-lb/gruut_lang_lb/`__init__.py`
+* data/lb/phonemes.txt
+* data/lb/language.yml
 * gruut-lang-lb/gruut_lang_lb/lexicon.db
 * gruut-lang-lb/gruut_lang_lb/g2p/model.crf
 * gruut-lang-lb/gruut_lang_lb/espeak/lexicon.db
 * gruut-lang-lb/gruut_lang_lb/espeak/g2p/model.crf
-* data/lb/phonemes.txt
-* data/lb/language.yml
+
 
 For future reference I saved also the following files :  
 * data/lb/ipa/g2p.corpus
