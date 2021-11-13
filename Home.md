@@ -56,6 +56,11 @@ def get_lb_settings(lang_dir=None, **settings_args) -> TextProcessorSettings:
     }
     return TextProcessorSettings(lang="lb_LU", **settings_args)
 ```   
+### README.md
+In the chapter `Supported Languages` I added the line `Luxembourgish (lb)`    
+
+### gruut-lang-lb/README.md
+Here is the content of the [gruut-lang-lb/README.m](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/README.md) file : `Language-specific files for Luxembourgish (lb) in gruut`   
 
 ### model.crf creation for IPA lexicon
 
