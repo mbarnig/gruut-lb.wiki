@@ -7,7 +7,8 @@ I modified the following files :
 * gruut/lang.py
 * README.md
 
-I added the following files :   
+I added the following files :  
+* gruut-lang-lb/LANGUAGE 
 * gruut-lang-lb/README.md
 * grutt-lang-lb/VERSION
 * gruut-lang-lb/setup.py
@@ -57,10 +58,17 @@ def get_lb_settings(lang_dir=None, **settings_args) -> TextProcessorSettings:
     return TextProcessorSettings(lang="lb_LU", **settings_args)
 ```   
 ### README.md
-In the chapter `Supported Languages` I added the line `Luxembourgish (lb)`    
+In the chapter `Supported Languages` I added the line `Luxembourgish (lb)`  
+
+### gruut-lang-lb/LANGUAGE
+The file [gruut-lang-lb/LANGUAGE](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/LANGUAGE) contains one statement : `lb Lëtzebuergesch`  
 
 ### gruut-lang-lb/README.md
-Here is the content of the [gruut-lang-lb/README.m](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/README.md) file : `Language-specific files for Luxembourgish (lb) in gruut`   
+Here is the content of the [gruut-lang-lb/README.m](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/README.md) file : `Language-specific files for Luxembourgish (lb) in gruut`  
+
+### gruut-lang-lb/setup.py
+
+ 
 
 ### model.crf creation for IPA lexicon
 
