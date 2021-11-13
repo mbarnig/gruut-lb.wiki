@@ -26,7 +26,7 @@ For future reference I saved also the following files :
 * data/lb/ipa/g2p.fst
 * data/lb/ipa/lexicon_nonaligned.db
 * data/lb/espeak/g2p.corpus
-* data/lb/epseak/g2p.fst
+* data/lb/espeak/g2p.fst
 * data/lb/espeak/lexicon_nonaligned.db
 
 ### gruut/const.py
@@ -136,14 +136,14 @@ setuptools.setup(
     long_description_content_type="text/markdown",
 )
 ```   
-## gruut-lang-lb/gruut_lang_lb/VERSION
+### gruut-lang-lb/gruut_lang_lb/VERSION
 I use [semantic versioning](https://en.wikipedia.org/wiki/Software_versioning) to assign a version number to my code. This is a formal convention for specifying compatibility using a three-part version number: major version; minor version; and patch. The patch number is incremented for minor changes and bug fixes which do not change the software's application programming interface. The minor version is incremented for releases that add new, but backward-compatible, API features and the major version is incremented for API changes which are not backward-compatible. For this first release which can be considered as advanced beta software I use the following numbers :   
 * major version : 0
 * minor version : 9
 * patch : 0
 * [Version](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/gruut_lang_lb/VERSION) : 0.9.0
 
-## gruut-lang-lb/gruut_lang_lb/__init__.py
+### gruut-lang-lb/gruut_lang_lb/__init__.py
 I copied the script [gruut-lang-lb/gruut_lang_lb/__init__.py](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/gruut_lang_lb/__init__.py) from other languages and changed only the first line :   
 ```  
 """Luxembourgish language resources"""
@@ -156,11 +156,26 @@ def get_lang_dir() -> Path:
     return _DIR
 ```   
 
-### model.crf creation for IPA lexicon
+### Luxembourgish pronunciation files
+The main source for the creation of the different pronunciation files is the [phonetic transcription](https://github.com/PeterGilles/Luxembourgish-language-resources/blob/master/phonetic%20transcription%20LOD.txt) of the wordlist of the Lëtzebuerger Online Dictionnaire (LOD), published on Github by [Peter Gilles](https://wwwfr.uni.lu/recherche/fhse/dhum/people/peter_gilles/), linguist at the University of Luxembourg. I edited this transcribed list in a text-editor to correct a few errors and to replace some phonemes. I named the modified list [lexicon-LOD-ipa-pipe.txt]().
 
-1. replace the pipe / | / in file [lexicon-LOD-gruut-pipe.txt]() with [space] to create the file [lexicon-LOD-ipa.txt]()
+The commands to create the following tools are described in the next chapters :    
 
-2. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.lexicon2db --casing lower --lexicon /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-ipa.txt --database /home/mbarnig/Downloads/lb-lb/LOD/ipa/lexicon.db`
+* data/lb/ipa/lexicon_nonaligned.db
+* gruut-lang-lb/gruut_lang_lb/lexicon.db
+* data/lb/ipa/g2p.corpus
+* data/lb/ipa/g2p.fst
+* gruut-lang-lb/gruut_lang_lb/g2p/model.crf
+* data/lb/espeak/lexicon_nonaligned.db
+* gruut-lang-lb/gruut_lang_lb/espeak/lexicon.db
+* data/lb/espeak/g2p.corpus
+* data/lb/espeak/g2p.fst
+* gruut-lang-lb/gruut_lang_lb/espeak/g2p/model.crf
+
+#### ipa files
+1. replace the pipe / | / in file `lexicon-LOD-gruut-pipe.txt`  with [space] to create the file [lexicon-LOD-ipa.txt]()
+
+2. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.lexicon2db --casing lower --lexicon /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-ipa.txt --database /home/mbarnig/Downloads/lb-lb/LOD/ipa/lexicon.db`. A copy of the database is renamed `lexicon_nonaligned`. 
 
 3. in folder `PHONETISAURUS/phonetisaurus-pypi`, run the command `phonetisaurus train --corpus /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.corpus --model /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.fst /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-ipa.txt` 
 
@@ -168,7 +183,7 @@ def get_lang_dir() -> Path:
 
 5. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.g2p train --corpus /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.corpus --output /home/mbarnig/Downloads/lb-lb/LOD/ipa/model.crf`  
 
-### model.crf creation for eSpeak lexicon
+#### espeak files
 
 6. replace the pipe / | / in file [lexicon-LOD-espeak-pipe.txt]() with [space] to create the file [lexicon-LOD-espeak.txt]() or use the script [espeak-lexicon-lb.sh]() to create the file [lexicon-LOD-espeak-2.txt]() :      
 ```  
