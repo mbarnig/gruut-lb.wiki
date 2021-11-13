@@ -15,9 +15,16 @@ I added the following files :
 * gruut-lang-lb/gruut_lang_lb/g2p/model.crf
 * gruut-lang-lb/gruut_lang_lb/espeak/lexicon.db
 * gruut-lang-lb/gruut_lang_lb/espeak/g2p/model.crf
+* data/lb/phonemes.txt
+* data/lb/language.yml
 
 For future reference I saved also the following files :  
-
+* data/lb/ipa/g2p.corpus
+* data/lb/ipa/g2p.fst
+* data/lb/ipa/lexicon_nonaligned.db
+* data/lb/espeak/g2p.corpus
+* data/lb/epseak/g2p.fst
+* data/lb/espeak/lexicon_nonaligned.db
 
 ### model.crf creation for IPA lexicon
 
