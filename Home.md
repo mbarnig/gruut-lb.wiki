@@ -12,7 +12,7 @@ I added the following files :
 * gruut-lang-lb/README.md
 * gruut-lang-lb/setup.py
 * gruut-lang-lb/gruut_lang_lb/VERSION
-* gruut-lang-lb/gruut_lang_lb/__init__.py
+* gruut-lang-lb/gruut_lang_lb/`__init__.py`
 * gruut-lang-lb/gruut_lang_lb/lexicon.db
 * gruut-lang-lb/gruut_lang_lb/g2p/model.crf
 * gruut-lang-lb/gruut_lang_lb/espeak/lexicon.db
