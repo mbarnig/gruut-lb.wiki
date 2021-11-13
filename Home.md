@@ -26,6 +26,37 @@ For future reference I saved also the following files :
 * data/lb/epseak/g2p.fst
 * data/lb/espeak/lexicon_nonaligned.db
 
+### gruut/const.py
+At position 28 I added the following line to the script [gruut/const.py](https://github.com/mbarnig/gruut-lb/edit/lëtzebuergesch/gruut/const.py)
+`"lb-lb": "lb",`    
+
+### gruut/lang.py
+At positions 146 and 464 and  I added the following lines to the script [gruut/lang.py](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut/lang.py)
+```  
+if lang_only == "lb":
+    # Lëtzebuergesch
+    return get_lb_settings(lang_dir, **settings_args)
+...
+# -----------------------------------------------------------------------------
+# Luxembourgish (lb-lb, Lëtzebuergesch)
+# -----------------------------------------------------------------------------
+
+def get_lb_settings(lang_dir=None, **settings_args) -> TextProcessorSettings:
+    """Create settings for Luxembourgish"""
+    settings_args = {
+        "major_breaks": {".", "?", "!"},
+        "minor_breaks": {",", ";", ":", "..."},
+        "word_breaks": {"-", "_"},
+        "begin_punctuations": {'"', "“", "«", "[", "(", "<", "„"},
+        "end_punctuations": {'"', "”", "»", "]", ")", ">"},
+        "default_currency": "EUR",
+        "default_date_format": InterpretAsFormat.DATE_DMY,
+        "replacements": [("’", "'")],  # normalize apostrophe
+        **settings_args,
+    }
+    return TextProcessorSettings(lang="lb_LU", **settings_args)
+```   
+
 ### model.crf creation for IPA lexicon
 
 1. replace the pipe / | / in file [lexicon-LOD-gruut-pipe.txt]() with [space] to create the file [lexicon-LOD-ipa.txt]()
