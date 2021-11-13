@@ -143,9 +143,17 @@ I use [semantic versioning](https://en.wikipedia.org/wiki/Software_versioning) t
 * [Version](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/gruut_lang_lb/VERSION) : 0.9.0
 
 ## gruut-lang-lb/gruut_lang_lb/__init__.py
+I copied the script [gruut-lang-lb/gruut_lang_lb/__init__.py](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/gruut_lang_lb/__init__.py) from other languages and changed only the first line :   
+```  
+"""Luxembourgish language resources"""
+from pathlib import Path
 
+_DIR = Path(__file__).parent
 
-
+def get_lang_dir() -> Path:
+    """Get directory with language resources"""
+    return _DIR
+```   
 
 ### model.crf creation for IPA lexicon
 
