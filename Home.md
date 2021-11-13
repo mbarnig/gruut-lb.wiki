@@ -10,8 +10,9 @@ I modified the following files :
 I added the following files :  
 * gruut-lang-lb/LANGUAGE 
 * gruut-lang-lb/README.md
-* grutt-lang-lb/VERSION
 * gruut-lang-lb/setup.py
+* gruut-lang-lb/gruut_lang_lb/VERSION
+* gruut-lang-lb/gruut_lang_lb/__init__.py
 * gruut-lang-lb/gruut_lang_lb/lexicon.db
 * gruut-lang-lb/gruut_lang_lb/g2p/model.crf
 * gruut-lang-lb/gruut_lang_lb/espeak/lexicon.db
@@ -70,6 +71,11 @@ Here is the content of the [gruut-lang-lb/README.m](https://github.com/mbarnig/g
 I copied the script [gruut-lang-lb/setup.py](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/setup.py) from other languages and replaced the langauge code by `lb` :   
 
 ```  
+### gruut-lang-lb/gruut_lang_lb/VERSION
+
+### gruut-lang-lb/gruut_lang_lb/__init__.py
+
+
 """Setup file for gruut_lang_lb"""
 from pathlib import Path
 
