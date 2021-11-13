@@ -28,6 +28,7 @@ For future reference I saved also the following files :
 * data/lb/espeak/g2p.corpus
 * data/lb/espeak/g2p.fst
 * data/lb/espeak/lexicon_nonaligned.db
+* data/lb/espeak/espeak-lexicon-lb.sh
 
 ### gruut/const.py
 At position 28 I added the following line to the script [gruut/const.py](https://github.com/mbarnig/gruut-lb/edit/lëtzebuergesch/gruut/const.py)
