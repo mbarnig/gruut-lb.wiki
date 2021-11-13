@@ -7,7 +7,7 @@ I modified the following files :
 * gruut/lang.py
 * README.md
 
-I added the following lines :   
+I added the following files :   
 * gruut-lang-lb/README.md
 * grutt-lang-lb/VERSION
 * gruut-lang-lb/setup.py
