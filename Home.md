@@ -2,6 +2,23 @@
 
 Here is the description how Luxembourgish is added as additional language in rhasspy/gruut.
 
+I modified the following files :   
+* gruut/const.py
+* gruut/lang.py
+* README.md
+
+I added the following lines :   
+* gruut-lang-lb/README.md
+* grutt-lang-lb/VERSION
+* gruut-lang-lb/setup.py
+* gruut-lang-lb/gruut_lang_lb/lexicon.db
+* gruut-lang-lb/gruut_lang_lb/g2p/model.crf
+* gruut-lang-lb/gruut_lang_lb/espeak/lexicon.db
+* gruut-lang-lb/gruut_lang_lb/espeak/g2p/model.crf
+
+For future reference I saved also the following files :  
+
+
 ### model.crf creation for IPA lexicon
 
 1. replace the pipe / | / in file [lexicon-LOD-gruut-pipe.txt]() with [space] to create the file [lexicon-LOD-ipa.txt]()
