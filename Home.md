@@ -135,6 +135,16 @@ setuptools.setup(
     long_description_content_type="text/markdown",
 )
 ```   
+## gruut-lang-lb/gruut_lang_lb/VERSION
+I use [semantic versioning](https://en.wikipedia.org/wiki/Software_versioning) to assign a version number to my code. This is a formal convention for specifying compatibility using a three-part version number: major version; minor version; and patch. The patch number is incremented for minor changes and bug fixes which do not change the software's application programming interface. The minor version is incremented for releases that add new, but backward-compatible, API features and the major version is incremented for API changes which are not backward-compatible. For this first release which can be considered as advanced beta software I use the following numbers :   
+* major version : 0
+* minor version : 9
+* patch : 0
+* [Version](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/gruut_lang_lb/VERSION) : 0.9.0
+
+## gruut-lang-lb/gruut_lang_lb/__init__.py
+
+
 
 
 ### model.crf creation for IPA lexicon
