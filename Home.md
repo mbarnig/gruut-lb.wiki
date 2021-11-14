@@ -22,16 +22,22 @@ I added the following files :
 
 
 For future reference I saved also the following files :
+
+* data/lb/archive/ipa/lexicon-LOD-gruut-pipe.txt  
 * data/lb/archive/ipa/lexicon-LOD-ipa.txt  
 * data/lb/archive/ipa/g2p.corpus
 * data/lb/archive/ipa/g2p.fst
 * data/lb/archive/ipa/lexicon_nonaligned.db
+* data/lb/archive/ipa/reduce_phonemes.py
 * data/lb/archive/espeak/lexicon-LOD-espeak-pipe.txt
+* data/lb/archive/espeak/lexicon-LOD-espeak.txt
 * data/lb/archive/espeak/lexicon-LOD-espeak-2.txt
 * data/lb/archive/espeak/g2p.corpus
 * data/lb/archive/espeak/g2p.fst
 * data/lb/archive/espeak/lexicon_nonaligned.db
 * data/lb/archive/espeak/espeak-lexicon-lb.sh
+* data/lb/archive/espeak/replace_phonemes.sh
+* data/lb/archive/espeak/replace_longvowel.sh
 
 ### gruut/const.py
 At position 28 I added the following line to the script [gruut/const.py](https://github.com/mbarnig/gruut-lb/edit/lëtzebuergesch/gruut/const.py)
@@ -161,7 +167,7 @@ def get_lang_dir() -> Path:
 ```   
 
 ### Luxembourgish pronunciation files
-The main source for the creation of the different pronunciation files is the [phonetic transcription](https://github.com/PeterGilles/Luxembourgish-language-resources/blob/master/phonetic%20transcription%20LOD.txt) of the wordlist of the Lëtzebuerger Online Dictionnaire (LOD), published on Github by [Peter Gilles](https://wwwfr.uni.lu/recherche/fhse/dhum/people/peter_gilles/), linguist at the University of Luxembourg. I edited this transcribed list in a text-editor to correct a few errors and to replace some phonemes. I named the modified list [lexicon-LOD-revised-pipe.txt](https://raw.githubusercontent.com/mbarnig/gruut-lb/l%C3%ABtzebuergesch/data/lb/archive/lexicon-LOD-revised-pipe.txt). I used the scripts [replace-phonemes.py](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/replace_phonemes.py) and [replace_longvowel.py](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/replace_longvowel.py) to create the list [lexicon-LOD-espeak-pipe.txt](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/lexicon-LOD-espeak-pipe.txt).
+The main source for the creation of the different pronunciation files is the [phonetic transcription](https://github.com/PeterGilles/Luxembourgish-language-resources/blob/master/phonetic%20transcription%20LOD.txt) of the wordlist of the Lëtzebuerger Online Dictionnaire (LOD), published on Github by [Peter Gilles](https://wwwfr.uni.lu/recherche/fhse/dhum/people/peter_gilles/), linguist at the University of Luxembourg. I edited this transcribed list in a text-editor to correct a few errors and to replace some phonemes. I named the modified list [lexicon-LOD-revised-pipe.txt](https://raw.githubusercontent.com/mbarnig/gruut-lb/l%C3%ABtzebuergesch/data/lb/archive/lexicon-LOD-revised-pipe.txt). I used the script [reduce_phonemes.py](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/ipa/reduce_phonemes.py) to create the list [lexicon-LOD-gruut-pipe](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/ipa/lexicon-LOD-gruut-pipe.txt). I used the scripts [replace-phonemes.py](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/replace_phonemes.py) and [replace_longvowel.py](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/replace_longvowel.py) to create the list [lexicon-LOD-espeak-pipe.txt](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/lexicon-LOD-espeak-pipe.txt).
 
 The commands to create the following tools are described in the next chapters :    
 
