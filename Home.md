@@ -344,6 +344,7 @@ I did the same insertions for the file [scipts/test-lang-packages.sh](https://gi
   
 To create a zip-archive of the Luxembourgish gruut language package in the distribution folder `dist` I run the shell script [zip-models.sh](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/scripts/zip-models.sh).
 ```   
+...
 running sdist
 running egg_info
 creating gruut_lang_lb.egg-info
@@ -378,4 +379,5 @@ creating dist
 Creating tar archive
 removing 'gruut_lang_lb-2.0.0' (and everything under it)
 /home/mbarnig/GRUUT-LB/gruut-lb/gruut-lang-lb
+...
 ```   
