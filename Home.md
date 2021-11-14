@@ -183,7 +183,7 @@ The commands to create the following tools are described in the next chapters :
 
 3. in folder `PHONETISAURUS/phonetisaurus-pypi`, run the command `phonetisaurus train --corpus /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.corpus --model /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.fst /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-ipa.txt` 
 
-4. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.corpus2db --corpus /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.corpus --database /home/mbarnig/Downloads/lb-lb/LOD/ipa/lexicon.db` to add the grapheme/phoneme alignments from g2p.corpus to the lexicon database
+4. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.corpus2db --corpus /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.corpus --database /home/mbarnig/Downloads/lb-lb/LOD/ipa/lexicon.db` to add the grapheme/phoneme alignments from the [g2p.corpus](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/ipa/g2p.corpus) to the lexicon database
 
 5. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.g2p train --corpus /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.corpus --output /home/mbarnig/Downloads/lb-lb/LOD/ipa/model.crf`  
 
@@ -209,7 +209,7 @@ done < $filename
 
 8. in folder `PHONETISAURUS/phonetisaurus-pypi`, run the command `phonetisaurus train --corpus /home/mbarnig/Downloads/lb-lb/LOD/espeak/g2p.corpus --model /home/mbarnig/Downloads/lb-lb/LOD/espeak/g2p.fst /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-espeak-2.txt` 
 
-9. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.corpus2db --corpus /home/mbarnig/Downloads/lb-lb/LOD/espeak/g2p.corpus --database /home/mbarnig/Downloads/lb-lb/LOD/espeak/lexicon.db` to add the grapheme/phoneme alignments from g2p.corpus to the lexicon database
+9. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.corpus2db --corpus /home/mbarnig/Downloads/lb-lb/LOD/espeak/g2p.corpus --database /home/mbarnig/Downloads/lb-lb/LOD/espeak/lexicon.db` to add the grapheme/phoneme alignments from [g2p.corpus](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/g2p.corpus) to the lexicon database
 
 10. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.g2p train --corpus /home/mbarnig/Downloads/lb-lb/LOD/espeak/g2p.corpus --output /home/mbarnig/Downloads/lb-lb/LOD/espeak/model.crf`   
 
