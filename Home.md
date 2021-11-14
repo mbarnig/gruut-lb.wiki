@@ -325,7 +325,21 @@ With [jq](https://stedolan.github.io/jq/) we can format the JSONL output from gr
   "marks_after": null
 } 
 ```    
+Here is the output from test `scripts/test-lang-dirs.sh` :   
 
+```   
+...
+it-it: ˈunasolaˈliŋɡwaˈnonɛˈmaiabbaˈstant͡sa‖
+it-it: ˌʊnasolalˈiŋɡwanonemajabːastˈantsa‖
+
+lb: ɑndɐʦæːɪthunzəɕdənnoʀdvɑntɑndzongəʃtʀidən‖
+lb: ˈɑndʁʦˈæːɪthˈunzˈəɕdˈənnˈoʀdvɑntˈɑndˌəzongəʃtʀˈidən‖
+Expected ɑndʁʦæːɪthunzəɕdənnoʀdvɑntɑndzongəʃtʀidən but got ɑndʁʦæːɪthunzəɕdənnoʀdvɑntɑndəzongəʃtʀidən
+
+nl: ənˈɛnkələtaːlɪsˈnɔːitɣənux‖
+nl: ənˈɛŋkələtˈaːlˈɪsnˈoːjtɣənˈux‖
+...
+```    
 
   
 
