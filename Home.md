@@ -22,15 +22,16 @@ I added the following files :
 
 
 For future reference I saved also the following files :
-* data/lb/ipa/lexicon-LOD-ipa.txt  
-* data/lb/ipa/g2p.corpus
-* data/lb/ipa/g2p.fst
-* data/lb/ipa/lexicon_nonaligned.db
-* data/lb/espeak/lexicon-LOD-espeak-2.txt
-* data/lb/espeak/g2p.corpus
-* data/lb/espeak/g2p.fst
-* data/lb/espeak/lexicon_nonaligned.db
-* data/lb/espeak/espeak-lexicon-lb.sh
+* data/lb/archive/ipa/lexicon-LOD-ipa.txt  
+* data/lb/archive/ipa/g2p.corpus
+* data/lb/archive/ipa/g2p.fst
+* data/lb/archive/ipa/lexicon_nonaligned.db
+* data/lb/archive/espeak/lexicon-LOD-espeak-pipe.txt
+* data/lb/archive/espeak/lexicon-LOD-espeak-2.txt
+* data/lb/archive/espeak/g2p.corpus
+* data/lb/archive/espeak/g2p.fst
+* data/lb/archive/espeak/lexicon_nonaligned.db
+* data/lb/archive/espeak/espeak-lexicon-lb.sh
 
 ### gruut/const.py
 At position 28 I added the following line to the script [gruut/const.py](https://github.com/mbarnig/gruut-lb/edit/lëtzebuergesch/gruut/const.py)
