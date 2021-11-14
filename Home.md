@@ -221,6 +221,7 @@ cd GRUUT-LB
 git clone https://github.com/mbarnig/gruut-lb.git
 cd gruut-lb
 pip3 install .
+python3 -m gruut --language lb "Moien Lëtzebuerg"
 ```    
  
 
