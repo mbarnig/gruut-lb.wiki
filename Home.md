@@ -159,11 +159,11 @@ setuptools.setup(
 )
 ```   
 ### gruut-lang-lb/gruut_lang_lb/VERSION
-I use [semantic versioning](https://en.wikipedia.org/wiki/Software_versioning) to assign a version number to my code. This is a formal convention for specifying compatibility using a three-part version number: major version; minor version; and patch. The patch number is incremented for minor changes and bug fixes which do not change the software's application programming interface. The minor version is incremented for releases that add new, but backward-compatible, API features and the major version is incremented for API changes which are not backward-compatible. For this first release which can be considered as advanced beta software I use the following numbers :   
+I use [semantic versioning](https://en.wikipedia.org/wiki/Software_versioning) to assign a version number to my code. This is a formal convention for specifying compatibility using a three-part version number: major version; minor version; and patch. The patch number is incremented for minor changes and bug fixes which do not change the software's application programming interface. The minor version is incremented for releases that add new, but backward-compatible, API features and the major version is incremented for API changes which are not backward-compatible. My first idea for this first release, which can be considered as advanced beta software, was to use the following numbers :   
 * major version : 0
 * minor version : 9
 * patch : 0
-* [Version](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/gruut_lang_lb/VERSION) : 0.9.0
+Finally I preferred using the same [version number 2.0.0](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/gruut_lang_lb/VERSION) as the other languages to avoid a version mismatch.
 
 ### gruut-lang-lb/gruut_lang_lb/__init__.py
 I copied the script [gruut-lang-lb/gruut_lang_lb/__init__.py](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/gruut_lang_lb/__init__.py) from other languages and changed only the first line :   
