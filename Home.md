@@ -73,7 +73,7 @@ The file [gruut-lang-lb/LANGUAGE](https://github.com/mbarnig/gruut-lb/blob/lëtz
 Here is the content of the [gruut-lang-lb/README.m](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/README.md) file : `Language-specific files for Luxembourgish (lb) in gruut`  
 
 ### gruut-lang-lb/setup.py
-I copied the script [gruut-lang-lb/setup.py](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/setup.py) from other languages and replaced the langauge code by `lb` :   
+I copied the script [gruut-lang-lb/setup.py](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/setup.py) from other languages and replaced the language code by `lb` :   
 
 ```  
 ### gruut-lang-lb/gruut_lang_lb/VERSION
@@ -161,7 +161,7 @@ def get_lang_dir() -> Path:
 ```   
 
 ### Luxembourgish pronunciation files
-The main source for the creation of the different pronunciation files is the [phonetic transcription](https://github.com/PeterGilles/Luxembourgish-language-resources/blob/master/phonetic%20transcription%20LOD.txt) of the wordlist of the Lëtzebuerger Online Dictionnaire (LOD), published on Github by [Peter Gilles](https://wwwfr.uni.lu/recherche/fhse/dhum/people/peter_gilles/), linguist at the University of Luxembourg. I edited this transcribed list in a text-editor to correct a few errors and to replace some phonemes. I named the modified list [lexicon-LOD-ipa-pipe.txt]().
+The main source for the creation of the different pronunciation files is the [phonetic transcription](https://github.com/PeterGilles/Luxembourgish-language-resources/blob/master/phonetic%20transcription%20LOD.txt) of the wordlist of the Lëtzebuerger Online Dictionnaire (LOD), published on Github by [Peter Gilles](https://wwwfr.uni.lu/recherche/fhse/dhum/people/peter_gilles/), linguist at the University of Luxembourg. I edited this transcribed list in a text-editor to correct a few errors and to replace some phonemes. I named the modified list [lexicon-LOD-gruut-pipe.txt](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/lexicon-LOD-gruut-pipe.txt).
 
 The commands to create the following tools are described in the next chapters :    
 
