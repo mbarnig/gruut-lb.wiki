@@ -212,3 +212,15 @@ done < $filename
 
 10. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.g2p train --corpus /home/mbarnig/Downloads/lb-lb/LOD/espeak/g2p.corpus --output /home/mbarnig/Downloads/lb-lb/LOD/espeak/model.crf`   
 
+### Installation and test
+Here are the commands to install the forked gruut project and to run the first tests :  
+```   
+python3 -m venv GRUUT-LB
+source GRUUT-LB/bin/activate
+cd GRUUT-LB
+git clone https://github.com/mbarnig/gruut-lb.git
+cd gruut-lb
+pip3 install .
+```    
+ 
+
