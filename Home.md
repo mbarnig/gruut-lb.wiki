@@ -236,8 +236,83 @@ The gruut command is line-oriented, consuming text and producing JSONL.
 
 With [jq](https://stedolan.github.io/jq/) we can format the JSONL output from gruut : `python3 -m gruut --language lb "Moien Lëtzebuerg" | jq`   
 
-```   
-```
+```  
+(GRUUT-LB) mbarnig@mbarnig-MS-7B22:~/GRUUT-LB/gruut-lb$ python3 -m gruut --language lb "Moien Lëtzebuerg" | jq
+{
+  "idx": 0,
+  "text": "Moien Lëtzebuerg",
+  "text_with_ws": "Moien Lëtzebuerg",
+  "text_spoken": "Moien Lëtzebuerg",
+  "par_idx": 0,
+  "lang": "lb",
+  "voice": "",
+  "words": [
+    {
+      "idx": 0,
+      "text": "Moien",
+      "text_with_ws": "Moien ",
+      "leading_ws": "",
+      "trailing_ws": " ",
+      "sent_idx": 0,
+      "par_idx": 0,
+      "lang": "lb",
+      "voice": "",
+      "pos": null,
+      "phonemes": [
+        "m",
+        "o",
+        "j",
+        "ə",
+        "n"
+      ],
+      "is_major_break": false,
+      "is_minor_break": false,
+      "is_punctuation": false,
+      "is_break": false,
+      "is_spoken": true,
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "marks_before": null,
+      "marks_after": null
+    },
+    {
+      "idx": 1,
+      "text": "Lëtzebuerg",
+      "text_with_ws": "Lëtzebuerg",
+      "leading_ws": "",
+      "trailing_ws": "",
+      "sent_idx": 0,
+      "par_idx": 0,
+      "lang": "lb",
+      "voice": "",
+      "pos": null,
+      "phonemes": [
+        "l",
+        "ə",
+        "ʦ",
+        "ə",
+        "b",
+        "uː",
+        "ɐ",
+        "ɕ"
+      ],
+      "is_major_break": false,
+      "is_minor_break": false,
+      "is_punctuation": false,
+      "is_break": false,
+      "is_spoken": true,
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "marks_before": null,
+      "marks_after": null
+    }
+  ],
+  "pause_before_ms": 0,
+  "pause_after_ms": 0,
+  "marks_before": null,
+  "marks_after": null
+} 
+```    
 
   
 
