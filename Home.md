@@ -342,4 +342,40 @@ nl: ənˈɛŋkələtˈaːlˈɪsnˈoːjtɣənˈux‖
 ```    
 I did the same insertions for the file [scipts/test-lang-packages.sh](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/scripts/test-lang-packages.sh).
   
-To create a zip-archive of the Luxembourgish gruut language package I run the shell script [zip-models.sh](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/scripts/zip-models.sh).
+To create a zip-archive of the Luxembourgish gruut language package in the distribution folder `dist` I run the shell script [zip-models.sh](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/scripts/zip-models.sh).
+```   
+running sdist
+running egg_info
+creating gruut_lang_lb.egg-info
+writing gruut_lang_lb.egg-info/PKG-INFO
+writing dependency_links to gruut_lang_lb.egg-info/dependency_links.txt
+writing top-level names to gruut_lang_lb.egg-info/top_level.txt
+writing manifest file 'gruut_lang_lb.egg-info/SOURCES.txt'
+reading manifest file 'gruut_lang_lb.egg-info/SOURCES.txt'
+writing manifest file 'gruut_lang_lb.egg-info/SOURCES.txt'
+running check
+creating gruut_lang_lb-2.0.0
+creating gruut_lang_lb-2.0.0/gruut_lang_lb
+creating gruut_lang_lb-2.0.0/gruut_lang_lb.egg-info
+creating gruut_lang_lb-2.0.0/gruut_lang_lb/espeak
+creating gruut_lang_lb-2.0.0/gruut_lang_lb/espeak/g2p
+creating gruut_lang_lb-2.0.0/gruut_lang_lb/g2p
+copying files to gruut_lang_lb-2.0.0...
+copying README.md -> gruut_lang_lb-2.0.0
+copying setup.py -> gruut_lang_lb-2.0.0
+copying gruut_lang_lb/VERSION -> gruut_lang_lb-2.0.0/gruut_lang_lb
+copying gruut_lang_lb/__init__.py -> gruut_lang_lb-2.0.0/gruut_lang_lb
+copying gruut_lang_lb/lexicon.db -> gruut_lang_lb-2.0.0/gruut_lang_lb
+copying gruut_lang_lb.egg-info/PKG-INFO -> gruut_lang_lb-2.0.0/gruut_lang_lb.egg-info
+copying gruut_lang_lb.egg-info/SOURCES.txt -> gruut_lang_lb-2.0.0/gruut_lang_lb.egg-info
+copying gruut_lang_lb.egg-info/dependency_links.txt -> gruut_lang_lb-2.0.0/gruut_lang_lb.egg-info
+copying gruut_lang_lb.egg-info/top_level.txt -> gruut_lang_lb-2.0.0/gruut_lang_lb.egg-info
+copying gruut_lang_lb/espeak/lexicon.db -> gruut_lang_lb-2.0.0/gruut_lang_lb/espeak
+copying gruut_lang_lb/espeak/g2p/model.crf -> gruut_lang_lb-2.0.0/gruut_lang_lb/espeak/g2p
+copying gruut_lang_lb/g2p/model.crf -> gruut_lang_lb-2.0.0/gruut_lang_lb/g2p
+Writing gruut_lang_lb-2.0.0/setup.cfg
+creating dist
+Creating tar archive
+removing 'gruut_lang_lb-2.0.0' (and everything under it)
+/home/mbarnig/GRUUT-LB/gruut-lb/gruut-lang-lb
+```   
