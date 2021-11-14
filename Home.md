@@ -342,4 +342,4 @@ nl: ənˈɛŋkələtˈaːlˈɪsnˈoːjtɣənˈux‖
 ```    
 I did the same insertions for the file [scipts/test-lang-packages.sh](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/scripts/test-lang-packages.sh).
   
-To create a zip-archive of the Luxembourgish gruut languagae package I run the shell script [zip-models.sh](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/scripts/zip-models.sh).
+To create a zip-archive of the Luxembourgish gruut language package I run the shell script [zip-models.sh](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/scripts/zip-models.sh).
