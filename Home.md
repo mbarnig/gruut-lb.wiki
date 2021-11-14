@@ -225,7 +225,7 @@ python3 -m gruut --language lb "Moien Lëtzebuerg"
 ```       
 The gruut command is line-oriented, consuming text and producing JSONL.   
 
-![gruut-moien](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/ipa/gruut-moien.png)
+![gruut-moien](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/gruut-moien.png)
 
 With [jq](https://stedolan.github.io/jq/) we can format the JSONL output from gruut : `python3 -m gruut --language lb "Moien Lëtzebuerg" | jq`   
 
