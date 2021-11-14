@@ -223,5 +223,7 @@ cd gruut-lb
 pip3 install .
 python3 -m gruut --language lb "Moien Lëtzebuerg"
 ```    
+![gruut-moien](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/ipa/gruut-moien.png)
+
  
 
