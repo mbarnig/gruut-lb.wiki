@@ -21,10 +21,12 @@ I added the following files :
 * gruut-lang-lb/gruut_lang_lb/espeak/g2p/model.crf
 
 
-For future reference I saved also the following files :  
+For future reference I saved also the following files :
+* data/lb/ipa/lexicon-LOD-ipa.txt  
 * data/lb/ipa/g2p.corpus
 * data/lb/ipa/g2p.fst
 * data/lb/ipa/lexicon_nonaligned.db
+* data/lb/espeak/lexicon-LOD-espeak-2.txt
 * data/lb/espeak/g2p.corpus
 * data/lb/espeak/g2p.fst
 * data/lb/espeak/lexicon_nonaligned.db
