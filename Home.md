@@ -165,21 +165,21 @@ The main source for the creation of the different pronunciation files is the [ph
 
 The commands to create the following tools are described in the next chapters :    
 
-* data/lb/ipa/lexicon_nonaligned.db
+* data/lb/archive/ipa/lexicon_nonaligned.db
 * gruut-lang-lb/gruut_lang_lb/lexicon.db
-* data/lb/ipa/g2p.corpus
-* data/lb/ipa/g2p.fst
+* data/lb/archive/ipa/g2p.corpus
+* data/lb/archive/ipa/g2p.fst
 * gruut-lang-lb/gruut_lang_lb/g2p/model.crf
-* data/lb/espeak/lexicon_nonaligned.db
+* data/lb/archive/espeak/lexicon_nonaligned.db
 * gruut-lang-lb/gruut_lang_lb/espeak/lexicon.db
-* data/lb/espeak/g2p.corpus
-* data/lb/espeak/g2p.fst
+* data/lb/archive/espeak/g2p.corpus
+* data/lb/archive/espeak/g2p.fst
 * gruut-lang-lb/gruut_lang_lb/espeak/g2p/model.crf
 
 #### ipa files
-1. replace the pipe / | / in file `lexicon-LOD-gruut-pipe.txt`  with [space] to create the file [lexicon-LOD-ipa.txt]()
+1. replace the pipe / | / in file [lexicon-LOD-gruut-pipe.txt](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/ipa/lexicon-LOD-gruut-pipe.txt)  with [space] to create the file [lexicon-LOD-ipa.txt](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/ipa/lexicon-LOD-ipa.txt)
 
-2. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.lexicon2db --casing lower --lexicon /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-ipa.txt --database /home/mbarnig/Downloads/lb-lb/LOD/ipa/lexicon.db`. A copy of the database is renamed `lexicon_nonaligned`. 
+2. in folder `GRUUT/gruut/`, run the command `python3 -m gruut.lexicon2db --casing lower --lexicon /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-ipa.txt --database /home/mbarnig/Downloads/lb-lb/LOD/ipa/lexicon.db`. A copy of the database is renamed [lexicon_nonaligned.db](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/ipa/lexicon%20_nonaligned.db). 
 
 3. in folder `PHONETISAURUS/phonetisaurus-pypi`, run the command `phonetisaurus train --corpus /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.corpus --model /home/mbarnig/Downloads/lb-lb/LOD/ipa/g2p.fst /home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-ipa.txt` 
 
@@ -189,7 +189,7 @@ The commands to create the following tools are described in the next chapters :
 
 #### espeak files
 
-6. replace the pipe / | / in file [lexicon-LOD-espeak-pipe.txt]() with [space] to create the file [lexicon-LOD-espeak.txt]() or use the script [espeak-lexicon-lb.sh]() to create the file [lexicon-LOD-espeak-2.txt]() :      
+6. replace the pipe / | / in file [lexicon-LOD-espeak-pipe.txt](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/lexicon-LOD-espeak-pipe.txt) with [space] to create the file [lexicon-LOD-espeak.txt](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/lexicon-LOD-espeak.txt) or use the script [espeak-lexicon-lb.sh](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/espeak-lexicon-lb.sh) to create the file [lexicon-LOD-espeak-2.txt](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/data/lb/archive/espeak/lexicon-LOD-espeak-2.txt) :      
 ```  
 filename="/home/mbarnig/Downloads/lb-lb/LOD/LOD-words.txt"
 lexiconfile="/home/mbarnig/Downloads/lb-lb/LOD/lexicon-LOD-espeak.txt"
