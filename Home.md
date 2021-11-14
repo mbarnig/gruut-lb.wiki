@@ -6,6 +6,7 @@ I modified the following files :
 * gruut/const.py
 * gruut/lang.py
 * README.md
+* scripts/test-lang-dirs.sh
 
 I added the following files :  
 * gruut-lang-lb/LANGUAGE 
@@ -39,6 +40,8 @@ For future reference I saved also the following files :
 * data/lb/archive/espeak/replace_phonemes.sh
 * data/lb/archive/espeak/replace_longvowel.sh
 
+## modifications
+
 ### gruut/const.py
 At position 28 I added the following line to the script [gruut/const.py](https://github.com/mbarnig/gruut-lb/edit/lëtzebuergesch/gruut/const.py)
 `"lb-lb": "lb",`    
@@ -71,6 +74,15 @@ def get_lb_settings(lang_dir=None, **settings_args) -> TextProcessorSettings:
 ```   
 ### README.md
 In the chapter `Supported Languages` I added the line `Luxembourgish (lb)`  
+
+### scripts/test-lang-dirs.sh
+At positions 71 and 87 I added the following lines in the shaell script [scripts/test-lang-dirs.sh](https://github.com/mbarnig/gruut-lb/blob/l%C3%ABtzebuergesch/scripts/test-lang-dirs.sh) :   
+```  
+sentences['lb']="An der Zäit hunn sech den Nordwand an d’Sonn gestridden."
+voices['lb']='lb'
+```   
+
+## Additions
 
 ### gruut-lang-lb/LANGUAGE
 The file [gruut-lang-lb/LANGUAGE](https://github.com/mbarnig/gruut-lb/blob/lëtzebuergesch/gruut-lang-lb/LANGUAGE) contains one statement : `lb Lëtzebuergesch`  
@@ -313,6 +325,7 @@ With [jq](https://stedolan.github.io/jq/) we can format the JSONL output from gr
   "marks_after": null
 } 
 ```    
+
 
   
 
